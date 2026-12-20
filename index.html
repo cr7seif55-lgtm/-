@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>موسوعة إسلامية 2</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        <div class="logo-icon">☪</div>
+
+        <div>
+            <h1>موسوعة إسلامية</h1>
+            <span>الموسوعة الإسلامية 2</span>
+        </div>
+    </div>
+
+    <nav class="navbar">
+
+        <a href="#home">الرئيسية</a>
+        <a href="#quran">القرآن</a>
+        <a href="#hadith">الأحاديث</a>
+        <a href="#adhkar">الأذكار</a>
+        <a href="#prophets">الأنبياء</a>
+        <a href="#companions">الصحابة</a>
+        <a href="#scholars">العلماء</a>
+
+    </nav>
+
+    <button id="darkModeBtn" class="dark-btn">
+        🌙
+    </button>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ
+        </div>
+
+        <h2>
+            موسوعة إسلامية
+            <span>تجمع العلم والإيمان</span>
+        </h2>
+
+        <p>
+            القرآن الكريم، الأحاديث النبوية، الأذكار،
+            قصص الأنبياء، الصحابة والعلماء في مكان واحد.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#quran" class="main-btn">
+                📖 اقرأ القرآن
+            </a>
+
+            <a href="#adhkar" class="secondary-btn">
+                🤲 الأذكار
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="ابحث عن نبي، صحابي، شيخ، حديث أو ذكر..."
+        >
+
+        <button onclick="searchContent()">
+            🔎 بحث
+        </button>
+
+    </div>
+
+    <div id="searchResults"></div>
+
+</section>
+
+
+<!-- ================= QUICK CARDS ================= -->
+
+<section class="container">
+
+    <div class="section-title">
+
+        <span>✦</span>
+
+        <h2>أقسام الموسوعة</h2>
+
+        <span>✦</span>
+
+    </div>
+
+    <div class="categories">
+
+        <a href="#quran" class="category-card">
+            <div class="category-icon">📖</div>
+            <h3>القرآن الكريم</h3>
+            <p>آيات وسور من كتاب الله</p>
+        </a>
+
+        <a href="#hadith" class="category-card">
+            <div class="category-icon">ﷺ</div>
+            <h3>الأحاديث النبوية</h3>
+            <p>مختارات من السنة النبوية</p>
+        </a>
+
+        <a href="#adhkar" class="category-card">
+            <div class="category-icon">🤲</div>
+            <h3>الأذكار</h3>
+            <p>أذكار الصباح والمساء وغيرها</p>
+        </a>
+
+        <a href="#prophets" class="category-card">
+            <div class="category-icon">🌙</div>
+            <h3>الأنبياء</h3>
+            <p>قصص ومعلومات عن الأنبياء</p>
+        </a>
+
+        <a href="#companions" class="category-card">
+            <div class="category-icon">🕌</div>
+            <h3>الصحابة</h3>
+            <p>سير أشهر أصحاب النبي ﷺ</p>
+        </a>
+
+        <a href="#scholars" class="category-card">
+            <div class="category-icon">📚</div>
+            <h3>العلماء والشيوخ</h3>
+            <p>علماء تركوا أثرًا في الأمة</p>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= QURAN ================= -->
+
+<section id="quran" class="section quran-section">
+
+    <div class="section-title">
+
+        <span>✦</span>
+        <h2>القرآن الكريم</h2>
+        <span>✦</span>
+
+    </div>
+
+    <p class="section-intro">
+        قال الله تعالى:
+        <br>
+        <strong>
+            ﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾
+        </strong>
+    </p>
+
+
+    <div class="quran-grid">
+
+        <article class="quran-card">
+
+            <div class="surah-number">1</div>
+
+            <h3>سورة الفاتحة</h3>
+
+            <p class="quran-text">
+                الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝
+                الرَّحْمَٰنِ الرَّحِيمِ ۝
+                مَالِكِ يَوْمِ الدِّينِ ۝
+                إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝
+            </p>
+
+        </article>
+
+
+        <article class="quran-card">
+
+            <div class="surah-number">112</div>
+
+            <h3>سورة الإخلاص</h3>
+
+            <p class="quran-text">
+                قُلْ هُوَ اللَّهُ أَحَدٌ ۝
+                اللَّهُ الصَّمَدُ ۝
+                لَمْ يَلِدْ وَلَمْ يُولَدْ ۝
+                وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ۝
+            </p>
+
+        </article>
+
+
+        <article class="quran-card">
+
+            <div class="surah-number">94</div>
+
+            <h3>سورة الشرح</h3>
+
+            <p class="quran-text">
+                أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ۝
+                وَوَضَعْنَا عَنكَ وِزْرَكَ ۝
+                الَّذِي أَنقَضَ ظَهْرَكَ ۝
+                وَرَفَعْنَا لَكَ ذِكْرَكَ ۝
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HADITH ================= -->
+
+<section id="hadith" class="section">
+
+    <div class="section-title">
+
+        <span>✦</span>
+        <h2>الأحاديث النبوية</h2>
+        <span>✦</span>
+
+    </div>
+
+
+    <div class="hadith-container">
+
+        <article class="hadith-card">
+
+            <div class="hadith-icon">ﷺ</div>
+
+            <h3>النية</h3>
+
+            <p>
+                «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى»
+            </p>
+
+            <small>
+                متفق عليه
+            </small>
+
+        </article>
+
+
+        <article class="hadith-card">
+
+            <div class="hadith-icon">ﷺ</div>
+
+            <h3>الرحمة</h3>
+
+            <p>
+                «الراحمون يرحمهم الرحمن»
+            </p>
+
+            <small>
+                رواه الترمذي
+            </small>
+
+        </article>
+
+
+        <article class="hadith-card">
+
+            <div class="hadith-icon">ﷺ</div>
+
+            <h3>الأخلاق</h3>
+
+            <p>
+                «خيركم أحسنكم أخلاقًا»
+            </p>
+
+            <small>
+                ورد في الصحيح
+            </small>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ADHKAR ================= -->
+
+<section id="adhkar" class="section adhkar-section">
+
+    <div class="section-title">
+
+        <span>✦</span>
+        <h2>الأذكار</h2>
+        <span>✦</span>
+
+    </div>
+
+
+    <div class="adhkar-tabs">
+
+        <button onclick="showDhikr('morning')">
+            🌅 أذكار الصباح
+        </button>
+
+        <button onclick="showDhikr('evening')">
+            🌇 أذكار المساء
+        </button>
+
+        <button onclick="showDhikr('sleep')">
+            🌙 أذكار النوم
+        </button>
+
+        <button onclick="showDhikr('afterPrayer')">
+            🕌 بعد الصلاة
+        </button>
+
+    </div>
+
+
+    <div id="dhikrContainer" class="dhikr-container">
+
+        <div class="dhikr-card">
+
+            <span class="dhikr-decoration">﷽</span>
+
+            <p>
+                سُبْحَانَ اللَّهِ وَبِحَمْدِهِ
+            </p>
+
+            <div class="dhikr-count">
+                100 مرة
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROPHETS ================= -->
+
+<section id="prophets" class="section">
+
+    <div class="section-title">
+
+        <span>✦</span>
+        <h2>الأنبياء والرسل</h2>
+        <span>✦</span>
+
+    </div>
+
+
+    <div class="people-grid">
+
+        <article class="person-card">
+
+            <div class="person-image prophet">
+                آدم
+            </div>
+
+            <div class="person-content">
+
+                <h3>آدم عليه السلام</h3>
+
+                <p>
+                    أول البشر وأول الأنبياء، خلقه الله تعالى
+                    وأسكنه الجنة ثم أهبطه إلى الأرض لحكمة.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image prophet">
+                نوح
+            </div>
+
+            <div class="person-content">
+
+                <h3>نوح عليه السلام</h3>
+
+                <p>
+                    دعا قومه إلى عبادة الله وحده، وصبر على
+                    دعوته زمنًا طويلًا.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image prophet">
+                إبراهيم
+            </div>
+
+            <div class="person-content">
+
+                <h3>إبراهيم عليه السلام</h3>
+
+                <p>
+                    من أولي العزم من الرسل، دعا إلى التوحيد
+                    وكان مثالًا في اليقين والصبر.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image prophet">
+                موسى
+            </div>
+
+            <div class="person-content">
+
+                <h3>موسى عليه السلام</h3>
+
+                <p>
+                    رسول من أولي العزم، أرسله الله إلى فرعون
+                    وقومه ودعاهم إلى عبادة الله.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image prophet">
+                عيسى
+            </div>
+
+            <div class="person-content">
+
+                <h3>عيسى عليه السلام</h3>
+
+                <p>
+                    نبي كريم من أنبياء الله، أرسله الله إلى
+                    بني إسرائيل.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image prophet">
+                محمد ﷺ
+            </div>
+
+            <div class="person-content">
+
+                <h3>محمد ﷺ</h3>
+
+                <p>
+                    خاتم الأنبياء والمرسلين، أرسله الله رحمة
+                    للعالمين.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COMPANIONS ================= -->
+
+<section id="companions" class="section companions-section">
+
+    <div class="section-title">
+
+        <span>✦</span>
+        <h2>الصحابة رضي الله عنهم</h2>
+        <span>✦</span>
+
+    </div>
+
+
+    <div class="people-grid">
+
+
+        <article class="person-card">
+
+            <div class="person-image companion">
+                أبو بكر
+            </div>
+
+            <div class="person-content">
+
+                <h3>أبو بكر الصديق رضي الله عنه</h3>
+
+                <p>
+                    صاحب رسول الله ﷺ وأول الخلفاء الراشدين،
+                    عُرف بالصدق والثبات والإيمان.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image companion">
+                عمر
+            </div>
+
+            <div class="person-content">
+
+                <h3>عمر بن الخطاب رضي الله عنه</h3>
+
+                <p>
+                    ثاني الخلفاء الراشدين، اشتهر بالعدل
+                    والقوة في الحق.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image companion">
+                عثمان
+            </div>
+
+            <div class="person-content">
+
+                <h3>عثمان بن عفان رضي الله عنه</h3>
+
+                <p>
+                    ثالث الخلفاء الراشدين، عُرف بالحياء
+                    والكرم، ومن كتبة الوحي.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="person-card">
+
+            <div class="person-image companion">
+                علي
+            </div>
+
+            <div class="person-content">
+
+                <h3>علي بن أبي طالب رضي الله عنه</h3>
+
+                <p>
+                    ابن عم النبي ﷺ وزوج ابنته فاطمة رضي الله عنها،
+                    ورابع الخلفاء الراشدين.
+                </p>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCHOLARS ================= -->
+
+<section id="scholars" class="section">
+
+    <div class="section-title">
+
+        <span>✦</span>
+        <h2>العلماء والشيوخ</h2>
+        <span>✦</span>
+
+    </div>
+
+
+    <div class="scholars-grid">
+
+
+        <article class="scholar-card">
+
+            <div class="scholar-photo">
+                الشعراوي
+            </div>
+
+            <div class="scholar-info">
+
+                <h3>
+                    الشيخ محمد متولي الشعراوي
+                </h3>
+
+                <p>
+                    من أشهر علماء التفسير والدعوة في العصر الحديث،
+                    واشتهر بتفسير القرآن الكريم بأسلوب مبسط قريب من الناس.
+                </p>
+
+                <span class="scholar-tag">
+                    عالم ومفسر
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article class="scholar-card">
+
+            <div class="scholar-photo">
+                النووي
+            </div>
+
+            <div class="scholar-info">
+
+                <h3>
+                    الإمام النووي
+                </h3>
+
+                <p>
+                    من كبار علماء الحديث والفقه، ومن أشهر كتبه
+                    رياض الصالحين والأربعون النووية.
+                </p>
+
+                <span class="scholar-tag">
+                    عالم حديث وفقه
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article class="scholar-card">
+
+            <div class="scholar-photo">
+                ابن تيمية
+            </div>
+
+            <div class="scholar-info">
+
+                <h3>
+                    شيخ الإسلام ابن تيمية
+                </h3>
+
+                <p>
+                    عالم من علماء الإسلام، له مؤلفات كثيرة
+                    في العقيدة والفقه والتفسير والحديث.
+                </p>
+
+                <span class="scholar-tag">
+                    عالم وفقيه
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article class="scholar-card">
+
+            <div class="scholar-photo">
+                البخاري
+            </div>
+
+            <div class="scholar-info">
+
+                <h3>
+                    الإمام البخاري
+                </h3>
+
+                <p>
+                    من أعلام علماء الحديث، وصاحب كتاب
+                    صحيح البخاري.
+                </p>
+
+                <span class="scholar-tag">
+                    عالم حديث
+                </span>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TASBEEH ================= -->
+
+<section class="tasbeeh-section">
+
+    <div class="tasbeeh-box">
+
+        <div class="tasbeeh-symbol">
+            ☪
+        </div>
+
+        <h2>عداد التسبيح</h2>
+
+        <p>
+            سبحان الله
+        </p>
+
+        <div id="counter">
+            0
+        </div>
+
+        <div class="tasbeeh-buttons">
+
+            <button onclick="increaseCounter()">
+                تسبيح
+            </button>
+
+            <button onclick="resetCounter()">
+                إعادة
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DAILY DHIKR ================= -->
+
+<section class="daily-section">
+
+    <div class="daily-card">
+
+        <span>﴿</span>
+
+        <p id="dailyDhikr">
+            فاذكروني أذكركم
+        </p>
+
+        <span>﴾</span>
+
+        <button onclick="newDhikr()">
+            ذكر آخر
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        ☪
+    </div>
+
+    <h2>
+        موسوعة إسلامية 2
+    </h2>
+
+    <p>
+        موقع تعليمي للتعريف بالقرآن والسنة وسير الأنبياء
+        والصحابة والعلماء.
+    </p>
+
+    <div class="footer-links">
+
+        <a href="#home">الرئيسية</a>
+        <a href="#quran">القرآن</a>
+        <a href="#adhkar">الأذكار</a>
+        <a href="#prophets">الأنبياء</a>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 موسوعة إسلامية — جميع الحقوق محفوظة
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
